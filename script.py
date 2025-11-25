@@ -8,10 +8,10 @@ import sys
 import os
 
 
-api_id = 22749274
-api_hash = '734da4ba0c688ac7dee60fb32f38a7d5'
-phone = '+79272503171'
-id_my_chanel = -1003129576711
+api_id = """api_id"""
+api_hash = """api hash"""
+phone = """phone number"""
+id_my_chanel = """"my chanel id"""
 
 async def collect_single_group():
     client = TelegramClient('session', api_id, api_hash)
